@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Posts on GEOGUESSR</title>
+    <link>http://localhost:1313/post/</link>
+    <description>Recent content in Posts on GEOGUESSR</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Sun, 14 Jan 2024 07:07:07 +0100</lastBuildDate>
+    <atom:link href="http://localhost:1313/post/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>GEOGUESSR</title>
+      <link>http://localhost:1313/post/mt-first-post/</link>
+      <pubDate>Sun, 14 Jan 2024 07:07:07 +0100</pubDate>
+      <guid>http://localhost:1313/post/mt-first-post/</guid>
+      <description>&lt;p&gt;&lt;strong&gt;Esto es una página sobre el juego geoguessr.&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;Visita la página del juego &lt;a href=&#34;https://www.geoguessr.com/es&#34;&gt;Geoguessr&lt;/a&gt; website!&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;images.jpg&#34; alt=&#34;cristiano ronaldo&#34;&gt;&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
